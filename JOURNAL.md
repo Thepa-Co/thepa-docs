@@ -28,11 +28,11 @@
 
 ### Travail collectif
 
-- Élaboration de la fiche des choix d’authentification.
+- Réflexion du choix d’authentification.
 
 ### Contributions par personne
 
-- **Théo SALY** : Mise en place du CRUD "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, mise en forme du document des choix d’authentification.
+- **Théo SALY** : Mise en place du CRUD complet "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, élaboration de la fiche des choix d’authentification et mise en forme du document. d’authentification.
 - **Inacio RODRIGUES** : 
 - **Hayat MEGHLAT** : 
 - **Olivier DICK** : 
