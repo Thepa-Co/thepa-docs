@@ -28,11 +28,13 @@
 
 ### Travail collectif
 
-- Réflexion du choix d’authentification.
+- Réflexion du choix d'authentification, autorisation et d'erreurs.
+.
 
 ### Contributions par personne
 
-- **Théo SALY** : Mise en place du CRUD complet "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, élaboration de la fiche des choix d’authentification et mise en forme du document. d’authentification.
+- **Théo SALY** : Mise en place du CRUD complet "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, élaboration de la fiche des choix d'authentification, autorisation et erreurs
+ et mise en forme du document.
 - **Inacio RODRIGUES** : 
 - **Hayat MEGHLAT** : 
 - **Olivier DICK** : Page d'acceuil de l'application mobile + crud rooms
@@ -40,5 +42,5 @@
 
 ### Dépôts et version
 
-- Fiche des choix d’authentification : [Thepa-Co/thepa-docs]()
+- Fiche des choix d'authentification, autorisation et d'erreurs : [Thepa-Co/thepa-docs](./Fiche_authentification_autorisation_et_erreurs_R2_Theo_Saly_Inacio_Rodrigues_Hayat_Meghlat_Olivier_Dick_Thomas_Piet.pdf)
 - Commit et marqué par le tag `r2`.
