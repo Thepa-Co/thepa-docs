@@ -35,7 +35,7 @@
 - **Théo SALY** : Mise en place du CRUD complet "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, élaboration de la fiche des choix d’authentification et mise en forme du document. d’authentification.
 - **Inacio RODRIGUES** : 
 - **Hayat MEGHLAT** : 
-- **Olivier DICK** : 
+- **Olivier DICK** : Page d'acceuil de l'application mobile + crud rooms
 - **Thomas PIET** : Mise en place du socle de l'API (Express et TypeScript, structure par ressource, pool `pg` sur Neon, script de migration, erreurs au format RFC 7807, Docker), CRUD complet "users" (dont PUT et PATCH, mot de passe haché, hash jamais renvoyé), CRUD complet "cinemas" avec 8 tests Supertest, migrations `users` et `cinemas` appliquées sur Neon, ajout des requêtes PUT et des exemples de réponses (200, 400, 404, 409) dans la collection Postman.
 
 ### Dépôts et version
