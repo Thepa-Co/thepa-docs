@@ -1,5 +1,6 @@
 # Journal du projet Thépa
 
+
 ## 19/11/2026 : cadrage R1
 
 ### Travail collectif
@@ -21,3 +22,23 @@
 - Note de cadrage : [Fiche_Cadrage_R1_Theo_Saly_Inacio_Rodrigues_Hayat_Meghlat_Olivier_Dick_Thomas_Piet.pdf](https://github.com/Thepa-Co/thepa-docs/blob/main/Fiche_Cadrage_R1_Theo_Saly_Inacio_Rodrigues_Hayat_Meghlat_Olivier_Dick_Thomas_Piet.pdf).
 - Journal : [JOURNAL.md](https://github.com/Thepa-Co/thepa-docs/blob/main/JOURNAL.md).
 - Commit du cadrage créé et marqué par le tag `r1`.
+
+
+## 08/12/2026 : CRUD + choix d’authentification R2
+
+### Travail collectif
+
+- Élaboration de la fiche des choix d’authentification.
+
+### Contributions par personne
+
+- **Théo SALY** : Mise en place du CRUD "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, mise en forme du document des choix d’authentification.
+- **Inacio RODRIGUES** : 
+- **Hayat MEGHLAT** : 
+- **Olivier DICK** : 
+- **Thomas PIET** : 
+
+### Dépôts et version
+
+- Fiche des choix d’authentification : [Thepa-Co/thepa-docs]()
+- Commit et marqué par le tag `r2`.
