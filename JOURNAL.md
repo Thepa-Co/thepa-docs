@@ -35,7 +35,7 @@
 
 - **Théo SALY** : Mise en place du CRUD complet "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, élaboration de la fiche des choix d'authentification, autorisation et erreurs
  et mise en forme du document.
-- **Inacio RODRIGUES** : 
+- **Inacio RODRIGUES** : CRUD complet "screenings" (filtres film, cinéma et date ; `endsAt` calculé côté serveur) avec 17 tests Supertest, migration `005_create_screenings` et renumérotation des migrations 003 et 004 sur Neon, collection Postman "Screenings" (52 assertions), Node 24 imposé à l'équipe pour corriger les tests Testcontainers, relecture et validation des PR de l'équipe sur l'API (#7, #13, #14, #25, #26, #27, #29, #30, #31, #32).
 - **Hayat MEGHLAT** : 
 - **Olivier DICK** : Page d'accueil de l'application mobile (Ionic React), CRUD complet "rooms" (création, liste par cinéma, PATCH, PUT, suppression, 409 sur un nom déjà pris ou un changement de taille), CRUD "check-ins" (contrôle des billets à l'entrée), migration rooms et seats appliquée sur Neon, ajout dans la collection Postman d'un dossier "Tests Rooms" (37 requêtes : cas nominaux et cas d'échec 400, 404 et 409, erreurs vérifiées au format RFC 7807).
 - **Thomas PIET** : Mise en place du socle de l'API (Express et TypeScript, structure par ressource, pool `pg` sur Neon, script de migration, erreurs au format RFC 7807, Docker), CRUD complet "users" (dont PUT et PATCH, mot de passe haché, hash jamais renvoyé), CRUD complet "cinemas" avec 8 tests Supertest, migrations `users` et `cinemas` appliquées sur Neon, ajout des requêtes PUT et des exemples de réponses (200, 400, 404, 409) dans la collection Postman.
@@ -43,4 +43,5 @@
 ### Dépôts et version
 
 - Fiche des choix d'authentification, autorisation et d'erreurs : [Thepa-Co/thepa-docs](./Fiche_authentification_autorisation_et_erreurs_R2_Theo_Saly_Inacio_Rodrigues_Hayat_Meghlat_Olivier_Dick_Thomas_Piet.pdf)
+- Invitation à l'équipe Postman : [rejoindre l'équipe](https://app.getpostman.com/join-team?invite_code=6e11dfe7d9d2ce32838053192565e7dfb425bd7f003bd1fc770844a67c295e0e&target_code=2e3296ba776a0a27aeeb20b7aed22339).
 - Commit et marqué par le tag `r2`.
