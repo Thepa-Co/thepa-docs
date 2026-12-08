@@ -44,5 +44,5 @@
 
 - Fiche des choix d'authentification, autorisation et d'erreurs : [Thepa-Co/thepa-docs](./Fiche_authentification_autorisation_et_erreurs_R2_Theo_Saly_Inacio_Rodrigues_Hayat_Meghlat_Olivier_Dick_Thomas_Piet.pdf)
 - Documentation de l'API : [THEPA API Endpoints v1](https://thepa.docs.buildwithfern.com/thepa-api-endpoints-v-1/introduction).
-- Invitation à l'équipe Postman : [rejoindre l'équipe](https://app.getpostman.com/join-team?invite_code=6e11dfe7d9d2ce32838053192565e7dfb425bd7f003bd1fc770844a67c295e0e&target_code=2e3296ba776a0a27aeeb20b7aed22339).
+- Postman : [Postman](https://www.postman.com/ynov00/thepa/collection/jsncmkn/thpa-api-endpoints-api-v1?sideView=agentMode).
 - Commit et marqué par le tag `r2`.
