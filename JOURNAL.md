@@ -42,5 +42,5 @@
 
 ### Dépôts et version
 
-- Fiche des choix d'authentification, autorisation et d'erreurs : [Thepa-Co/thepa-docs](./Fiche_authentification_autorisation_et_erreurs_R2_Theo_Saly_Inacio_Rodrigues_Hayat_Meghlat_Olivier_Dick_Thomas_Piet.pdf)
+- Fiche des choix d'authentification, autorisation et d'erreurs : [Thepa-Co/thepa-docs]()
 - Commit et marqué par le tag `r2`.
