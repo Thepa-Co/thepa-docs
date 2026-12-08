@@ -1,5 +1,6 @@
 # Journal du projet Thépa
 
+
 ## 19/11/2026 : cadrage R1
 
 ### Travail collectif
@@ -22,20 +23,22 @@
 - Journal : [JOURNAL.md](https://github.com/Thepa-Co/thepa-docs/blob/main/JOURNAL.md).
 - Commit du cadrage créé et marqué par le tag `r1`.
 
-## 08/12/2026 : rendu R2, API REST et CRUD
+
+## 08/12/2026 : CRUD + choix d’authentification R2
 
 ### Travail collectif
 
-- Conventions de code et format d'erreur communs : structure `src/<ressource>/`, nommage en anglais, URI au pluriel, erreurs au format RFC 7807.
+- Élaboration de la fiche des choix d’authentification.
 
 ### Contributions par personne
 
-- **Thomas PIET** :
-  - Socle de l'API : Express 5 et TypeScript, structure par ressource (route, service, repository, schema), pool `pg` sur Neon et helper `withTransaction`, script de migration (`npm run db:migrate`), gestionnaire d'erreurs centralisé au format RFC 7807, Dockerfile et `docker-compose.yml`.
-  - CRUD complet de la ressource Users sous `/api/v1/users` : création (201 + `Location`), liste, lecture, remplacement (PUT), modification partielle (PATCH) et suppression (204), avec les erreurs 400, 404 et 409.
-  - Migration `001_create_users.sql` appliquée sur Neon : email unique sans tenir compte de la casse, rôle, `cinema_id` réservé au staff.
-  - Sécurité des données : requêtes SQL paramétrées, mots de passe hachés avec `scrypt`, hash jamais renvoyé dans les réponses.
+- **Théo SALY** : Mise en place du CRUD "movies" + création de plusieurs collections Postman, organisés par ressource et avec leurs codes de réponse attendus, mise en forme du document des choix d’authentification.
+- **Inacio RODRIGUES** : 
+- **Hayat MEGHLAT** : 
+- **Olivier DICK** : 
+- **Thomas PIET** : Mise en place du socle de l'API (Express et TypeScript, structure par ressource, pool `pg` sur Neon, script de migration, erreurs au format RFC 7807, Docker), CRUD complet "users" (dont PUT et PATCH, mot de passe haché, hash jamais renvoyé), CRUD complet "cinemas" avec 8 tests Supertest, migrations `users` et `cinemas` appliquées sur Neon, ajout des requêtes PUT et des exemples de réponses (200, 400, 404, 409) dans la collection Postman.
 
 ### Dépôts et version
 
-- API : [#1 socle](https://github.com/Thepa-Co/web-services-thepa-api/pull/1), [#7 CRUD Users](https://github.com/Thepa-Co/web-services-thepa-api/pull/7) et [#14 PUT, préfixe `/api/v1` et structure](https://github.com/Thepa-Co/web-services-thepa-api/pull/14).
+- Fiche des choix d’authentification : [Thepa-Co/thepa-docs]()
+- Commit et marqué par le tag `r2`.
