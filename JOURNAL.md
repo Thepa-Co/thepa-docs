@@ -36,7 +36,7 @@
 - **Inacio RODRIGUES** : 
 - **Hayat MEGHLAT** : 
 - **Olivier DICK** : 
-- **Thomas PIET** : 
+- **Thomas PIET** : Mise en place du socle de l'API (Express et TypeScript, structure par ressource, pool `pg` sur Neon, script de migration, erreurs au format RFC 7807, Docker), CRUD complet "users" (dont PUT et PATCH, mot de passe haché, hash jamais renvoyé), CRUD complet "cinemas" avec 8 tests Supertest, migrations `users` et `cinemas` appliquées sur Neon, ajout des requêtes PUT et des exemples de réponses (200, 400, 404, 409) dans la collection Postman.
 
 ### Dépôts et version
 
