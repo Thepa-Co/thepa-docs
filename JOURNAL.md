@@ -46,3 +46,24 @@
 - Documentation de l'API : [THEPA API Endpoints v1](https://thepa.docs.buildwithfern.com/thepa-api-endpoints-v-1/introduction).
 - Postman : [Postman](https://www.postman.com/ynov00/thepa/collection/jsncmkn/thpa-api-endpoints-api-v1?sideView=agentMode).
 - Commit et marqué par le tag `r2`.
+
+
+
+## 11/12/2026 : Erreurs, validation, tests et OpenAPI
+
+### Travail collectif
+
+- Réflexion des choix d'erreurs, validation et tests
+
+
+### Contributions par personne
+
+- **Théo SALY** : Création des routes d’authentification, intégration de la page d’accueil web et développement des pages de connexion et d’inscription web, reliées à l’API.
+- **Inacio RODRIGUES** : 
+- **Hayat MEGHLAT** : 
+- **Olivier DICK** : 
+- **Thomas PIET** : 
+
+### Dépôts et version
+
+- Commit et marqué par le tag `r3`.
