@@ -60,7 +60,7 @@
 
 - **Théo SALY** : Création des routes d’authentification, intégration de la page d’accueil web et développement des pages de connexion et d’inscription web, reliées à l’API.
 - **Inacio RODRIGUES** : 
-- **Hayat MEGHLAT** : 
+- **Hayat MEGHLAT** : Documentation OpenAPI générée depuis les schémas Zod (zod-to-openapi, registre commun et schéma d'erreur Problem RFC 7807), documentation des routes Users avec exemples et réponses d'erreur, Swagger UI sur /docs et contrat brut sur /docs/openapi.json, test de validité du contrat avec swagger-parser lancé par npm test, section OpenAPI ajoutée au README, relecture et validation PR.
 - **Olivier DICK** : 
 - **Thomas PIET** : 
 
