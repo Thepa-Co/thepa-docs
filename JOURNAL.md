@@ -62,7 +62,7 @@
 - **Inacio RODRIGUES** : Contrat d'erreur RFC 7807 centralisé avec tests unitaires et documentation dans le README (#56), préfixe d'URI unique `/api/v1` et vérification des en-têtes `Location` (#60), formalisation des décisions communes sur les erreurs et le nommage des schémas Zod (thepa-docs#2), préparation de la clôture R3, relecture et validation des PR de l'équipe sur l'API (#50, #52, #53, #55, #57, #58, #59) et le web (#3, #4, #5).
 - **Hayat MEGHLAT** : Documentation OpenAPI générée depuis les schémas Zod (zod-to-openapi, registre commun et schéma d'erreur Problem RFC 7807), documentation des routes Users avec exemples et réponses d'erreur, Swagger UI sur /docs et contrat brut sur /docs/openapi.json, test de validité du contrat avec swagger-parser lancé par npm test, section OpenAPI ajoutée au README, relecture et validation PR.
 - **Olivier DICK** : 
-- **Thomas PIET** : 
+- **Thomas PIET** : Schémas Zod de Users (création, remplacement, modification partielle, paramètre `id` et représentation renvoyée sans mot de passe ni hash), corps stricts qui refusent un champ inconnu et le nomment dans `errors`, middleware de validation `validateBody` réutilisable et 12 tests Supertest du CRUD Users dont les cas 400, 404 et 409 (#34), nettoyage des entrées avec l'email normalisé avant validation (espaces retirés, minuscules) et son test (#52), exemples d'erreur RFC 7807 dans l'OpenAPI de Users pour chaque cas 400, 404 et 409, exemples de requête et de réponse pour PUT et PATCH, et test qui vérifie que chaque réponse documentée a un exemple (#59).
 
 ### Dépôts et version
 
