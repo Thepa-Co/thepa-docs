@@ -61,7 +61,7 @@
 - **Théo SALY** : Création des routes d’authentification, intégration de la page d’accueil web et développement des pages de connexion et d’inscription web, reliées à l’API.
 - **Inacio RODRIGUES** : Contrat d'erreur RFC 7807 centralisé avec tests unitaires et documentation dans le README (#56), préfixe d'URI unique `/api/v1` et vérification des en-têtes `Location` (#60), formalisation des décisions communes sur les erreurs et le nommage des schémas Zod (thepa-docs#2), préparation de la clôture R3, relecture et validation des PR de l'équipe sur l'API (#50, #52, #53, #55, #57, #58, #59) et le web (#3, #4, #5).
 - **Hayat MEGHLAT** : Documentation OpenAPI générée depuis les schémas Zod (zod-to-openapi, registre commun et schéma d'erreur Problem RFC 7807), documentation des routes Users avec exemples et réponses d'erreur, Swagger UI sur /docs et contrat brut sur /docs/openapi.json, test de validité du contrat avec swagger-parser lancé par npm test, section OpenAPI ajoutée au README, relecture et validation PR.
-- **Olivier DICK** : 
+- **Olivier DICK** : Application mobile : pages de connexion, d'inscription et de compte reliées à l'API (contexte d'authentification et redirection après connexion), onglets Cinémas, Billets et Contrôle (réservé au staff), parcours de réservation (détail film et cinéma, choix de la séance et des places, paiement, billet) avec un test e2e Playwright connexion → réservation → paiement → billet (mobile#4). API : test de workflow complet sur Users (POST → GET → PATCH → DELETE → GET 404) (#53), `npm test` lancé à froid depuis un clone neuf de `develop` et section Tests du README (prérequis Node 24 et Docker, commandes, problèmes connus) (#55).
 - **Thomas PIET** : 
 
 ### Dépôts et version
